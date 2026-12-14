@@ -36,7 +36,7 @@ RUN CGO_ENABLED=1 \
     -o ./fleet-desktop ./orbit/cmd/desktop
 
 # Base Image
-FROM ghcr.io/ublue-os/base-main:44
+FROM ghcr.io/ublue-os/base-main:45
 
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:latest
